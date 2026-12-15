@@ -1,6 +1,9 @@
 # Brewly — Flutter Coffee Ordering UI
 
 A lightweight two-screen Android coffee-ordering app built with **Flutter** and **Dart**.
+<img width="1280" height="1120" alt="app_ui_preview" src="https://github.com/user-attachments/assets/f1e1794d-bd97-442a-a435-7fe6d983418f" />
+
+
 
 ## Screens
 
@@ -9,6 +12,8 @@ A lightweight two-screen Android coffee-ordering app built with **Flutter** and 
    - Short tagline.
    - Get Started and Sign In buttons.
    - Both buttons open the Home screen.
+   - <img width="480" height="1040" alt="welcome_screen_preview" src="https://github.com/user-attachments/assets/643e4e50-e53e-4e96-80d5-f95802bbf939" />
+
 
 2. **Home Screen**
    - Greeting and profile icon.
@@ -17,6 +22,8 @@ A lightweight two-screen Android coffee-ordering app built with **Flutter** and 
    - Drink cards with descriptions and prices.
    - Add-to-cart buttons.
    - Favorites and Cart tabs with basic local state.
+   - <img width="480" height="1040" alt="home_screen_preview" src="https://github.com/user-attachments/assets/4785669b-43ff-4af8-8f0f-bf93924e8df6" />
+
 
 ## Features
 
